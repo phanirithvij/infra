@@ -7,7 +7,6 @@
 let
   repoAllowlist = [
     # keep-sorted start case=no
-    "nix-community/home-manager"
     "nix-community/infra"
     "nix-community/neovim-nightly-overlay"
     "nix-community/nixos-images"
